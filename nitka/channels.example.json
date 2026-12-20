@@ -1,0 +1,26 @@
+[
+  {
+    "channel": "kablookfashion",
+    "alias": "nicel",
+    "markup": 350,
+    "exclude": "",
+    "historyPhotos": 2000,
+    "minWholesale": 5
+  },
+  {
+    "channel": "vojelavi_opt",
+    "alias": "versol",
+    "markup": 350,
+    "exclude": "",
+    "historyPhotos": 2000,
+    "minWholesale": 5
+  },
+  {
+    "channel": "sevenanna",
+    "alias": "gibral",
+    "markup": 350,
+    "exclude": "",
+    "historyPhotos": 2000,
+    "minWholesale": 5
+  }
+]

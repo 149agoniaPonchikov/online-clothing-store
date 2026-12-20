@@ -1,0 +1,29 @@
+[Unit]
+Description=7km style Telegram alerts
+After=network.target
+
+[Service]
+User=nitka
+Group=nitka
+WorkingDirectory=/opt/nitka
+StateDirectory=nitka
+StateDirectoryMode=0700
+Environment=DATA_DIR=/var/lib/nitka
+Environment=TG_DIR=/var/lib/7km-reader
+StateDirectory=7km-reader
+ExecStart=/usr/bin/python3 -B /opt/nitka/alerts.py
+Restart=on-failure
+RestartSec=4
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

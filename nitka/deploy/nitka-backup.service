@@ -1,0 +1,10 @@
+[Unit]
+Description=Nitka encrypted offsite backup
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/nitka-backup.env
+ExecStart=/bin/bash /opt/nitka/deploy/backup.sh
+UMask=0077
+PrivateTmp=true
